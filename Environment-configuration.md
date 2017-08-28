@@ -22,4 +22,5 @@ with<br>
                       }
     }
 </code>
-### Step 2: <code>npm serve</code>
+### Step 2:
+<code>npm serve</code>
