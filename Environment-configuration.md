@@ -7,7 +7,9 @@ To migrate angular-cli.json follow the example below:
 ## Solution to resolve:
 ### Step 1:
 Replace<br>
+<code>
 "environments": { "source": "environments/environment.ts", "dev": "environments/environment.ts", "prod": "environments/environment.prod.ts" }
+</code>
 <br>
 with<br>
 <br>
