@@ -1,4 +1,4 @@
-## <u>Problem encountered:</u>
+## Problem encountered:
 Environment configuration does not contain "environmentSource" entry.<br>
 A new environmentSource entry replaces the previous source entry inside environments.<br>
 To migrate angular-cli.json follow the example below:
