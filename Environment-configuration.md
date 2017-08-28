@@ -11,13 +11,15 @@ Replace<br>
 "environments": { "source": "environments/environment.ts", "dev": "environments/environment.ts", "prod": "environments/environment.prod.ts" }
 </code>
 <br>
+
 with<br>
 <br>
+<code>
 "environmentSource": "environments/environment.ts",
       "environments": {
                         "dev": "environments/environment.ts",
                         "prod": "environments/environment.prod.ts"
                       }
     }
-
-### Step 2: npm serve
+</code>
+### Step 2: <code>npm serve</code>
