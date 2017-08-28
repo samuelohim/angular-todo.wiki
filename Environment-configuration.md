@@ -6,6 +6,9 @@ To migrate angular-cli.json follow the example below:
 
 ## Solution to resolve:
 ### Step 1:
+Locate angular-cli.json
+
+### Step 2:
 Replace<br>
 <code>
 "environments": { "source": "environments/environment.ts", "dev": "environments/environment.ts", "prod": "environments/environment.prod.ts" }
@@ -22,5 +25,5 @@ with<br>
                       }
     }
 </code>
-### Step 2:
+### Step 3:
 <code>npm serve</code>
